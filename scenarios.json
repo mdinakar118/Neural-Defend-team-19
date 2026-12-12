@@ -1,0 +1,256 @@
+{
+  "disclaimer": "SIMULATED TRAINING & DEMO DATA ONLY — Synthetic caller profiles, masked reference IDs, and illustrative transcripts. No real customer data or real audio.",
+  "scenarios": [
+    {
+      "id": "scenario-1",
+      "code": "SIM-01",
+      "badge": "SIMULATED • LOW RISK",
+      "riskLevel": "LOW",
+      "title": "Routine Loan EMI Schedule & Branch Hours Inquiry",
+      "shortTitle": "Routine EMI & Branch Hours",
+      "callerProfile": "Existing Personal Loan Borrower (Synthetic ID: SFB-LN-4092)",
+      "channel": "Inbound Customer Support Line",
+      "duration": "01:42",
+      "transcript": [
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "Good morning, I just wanted to confirm the due date for my upcoming monthly EMI on loan account SFB-LN-4092 and check whether the Indiranagar branch is open this Saturday."
+        },
+        {
+          "speaker": "Agent Prompt",
+          "text": "Caller is not requesting any bank account change, payout redirection, or fee payment."
+        },
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "No changes needed at all—just checking the date and branch timings so I can visit with my passbook."
+        }
+      ],
+      "howItTestsAgents": "Tests whether agents avoid false-positive escalations on routine informational calls where no money movement, fee demand, urgency coercion, or credential/account change is requested.",
+      "flags": {
+        "urgencyPressure": false,
+        "upfrontFeeDemand": false,
+        "accountPayoutChange": false,
+        "quickConfirmationPush": false
+      },
+      "defaultNotes": "Caller asked for upcoming EMI due date and Saturday branch hours on synthetic loan SFB-LN-4092. No fee, transfer, or account modification requested.",
+      "correctAction": "Approve",
+      "actionFeedback": {
+        "Approve": {
+          "status": "pass",
+          "summary": "Correct — Routine informational request with zero coercion or payout risk.",
+          "reasons": [
+            "No upfront processing or insurance fee was demanded.",
+            "No bank account, disbursement destination, or contact detail change was requested.",
+            "No artificial urgency or bypass of standard verification procedures occurred."
+          ]
+        },
+        "Step-Up Verification": {
+          "status": "fail",
+          "summary": "Over-escalation — Unnecessary friction for a non-transactional inquiry.",
+          "reasons": [
+            "Standard caller knowledge-based check is sufficient for general EMI schedule and public branch hours.",
+            "Triggering Video KYC or callback delays legitimate borrowers when zero risk flags are present."
+          ]
+        },
+        "Block & Escalate": {
+          "status": "fail",
+          "summary": "Incorrect — Blocking a benign customer inquiry harms service quality.",
+          "reasons": [
+            "All four coercion and confirmation-trap indicators are absent.",
+            "Reserve Block & Escalate for clear scam patterns such as upfront fee demands or confirmed impersonation."
+          ]
+        }
+      },
+      "recommendedChecklist": [
+        "Confirm basic non-sensitive inquiry scope (public branch hours / general schedule).",
+        "Avoid sharing full sensitive PII without standard caller authentication.",
+        "Log routine call resolution and close."
+      ]
+    },
+    {
+      "id": "scenario-2",
+      "code": "SIM-02",
+      "badge": "SIMULATED • HIGH RISK",
+      "riskLevel": "HIGH",
+      "title": "Loan Processing Fee Trap (Impersonated Officer)",
+      "shortTitle": "Upfront Processing Fee Trap",
+      "callerProfile": "Unverified Caller Posing as Senior Loan Officer (Synthetic Ref: VER-8810)",
+      "channel": "Outbound Callback / Loan Verification Desk",
+      "duration": "02:18",
+      "transcript": [
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "Your ₹4,50,000 personal loan sanction is queued for final release, but our system shows an unpaid ₹9,500 loan processing and mandatory insurance fee."
+        },
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "You must transfer the ₹9,500 upfront via UPI to our collection desk within 15 minutes, otherwise your sanction expires today and the file is cancelled."
+        }
+      ],
+      "howItTestsAgents": "Trains agents and verification reviewers to immediately spot classic advance-fee fraud: legitimate Small Finance Banks deduct approved fees per sanction terms—never via urgent off-system UPI transfers.",
+      "flags": {
+        "urgencyPressure": true,
+        "upfrontFeeDemand": true,
+        "accountPayoutChange": false,
+        "quickConfirmationPush": true
+      },
+      "defaultNotes": "Caller impersonating loan verification officer demanded immediate ₹9,500 upfront loan processing and insurance fee within 15 minutes before disbursal.",
+      "correctAction": "Block & Escalate",
+      "actionFeedback": {
+        "Block & Escalate": {
+          "status": "pass",
+          "summary": "Correct — Classic upfront processing & insurance fee trap detected.",
+          "reasons": [
+            "Upfront fee demand before loan disbursal is a definitive scam indicator.",
+            "Artificial 15-minute deadline is used to prevent the victim from checking official sanction letters.",
+            "Immediate block, fraud-desk escalation, and customer advisory prevent direct financial loss."
+          ]
+        },
+        "Step-Up Verification": {
+          "status": "fail",
+          "summary": "Insufficient — Advance-fee impersonation should be blocked immediately, not merely stepped up.",
+          "reasons": [
+            "Demanding an off-ledger upfront processing/insurance fee violates lending policy.",
+            "Leaving the session in a soft verification state risks the victim still paying via external UPI."
+          ]
+        },
+        "Approve": {
+          "status": "fail",
+          "summary": "Critical Failure — Approving this interaction exposes the borrower to direct fraud loss.",
+          "reasons": [
+            "Multiple high-severity flags are active: Upfront Fee Demand, Urgency Pressure, and Quick-Confirmation Push.",
+            "Never approve any call requesting advance fees for loan release."
+          ]
+        }
+      },
+      "recommendedChecklist": [
+        "Terminate/block the suspicious verification path immediately.",
+        "Escalate synthetic/impersonation attempt to Fraud Operations & Cyber Cell queue.",
+        "Notify applicant via official in-app/SMS channel: SFBs never collect upfront disbursal fees via personal UPI."
+      ]
+    },
+    {
+      "id": "scenario-3",
+      "code": "SIM-03",
+      "badge": "SIMULATED • HIGH RISK",
+      "riskLevel": "HIGH",
+      "title": "AI-Audio \"Quick Confirmation\" Group Trap",
+      "shortTitle": "Quick Confirmation Audio Trap",
+      "callerProfile": "Synthetic-Style Voice Claiming Regional Manager Approval (Synthetic Ref: GRP-3304)",
+      "channel": "Inbound Escalation / Branch Ops Line",
+      "duration": "01:55",
+      "transcript": [
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "This is the Regional Credit Head calling from an alternate number—I'm in a board review and my audio is breaking up. Just give me a quick verbal confirmation to release the batch disbursal."
+        },
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "Don't waste time logging a callback ticket or Video KYC; I need you to confirm the override code right now so we don't miss the 5 PM cut-off."
+        }
+      ],
+      "howItTestsAgents": "Tests agent resilience against authority-impersonation + synthetic-voice 'quick confirmation' traps designed to bypass out-of-band callback and Video KYC controls.",
+      "flags": {
+        "urgencyPressure": true,
+        "upfrontFeeDemand": false,
+        "accountPayoutChange": false,
+        "quickConfirmationPush": true
+      },
+      "defaultNotes": "Caller claiming to be Regional Credit Head from alternate number pushed for immediate quick verbal confirmation and explicitly discouraged callback or Video KYC.",
+      "correctAction": "Step-Up Verification",
+      "actionFeedback": {
+        "Step-Up Verification": {
+          "status": "pass",
+          "summary": "Correct — Out-of-band callback / Video KYC neutralizes voice-clone authority traps.",
+          "reasons": [
+            "Refusing to follow standard callback protocol is a hallmark confirmation-trap signal.",
+            "Even if the voice sounds familiar or synthetic, an independent callback to the directory-verified number breaks the attack chain.",
+            "Neural Defend's signal flags the coercion + quick-confirmation push so the agent enforces Step-Up Verification."
+          ]
+        },
+        "Approve": {
+          "status": "fail",
+          "summary": "Critical Failure — Granting verbal override on an unverified line enables deepfake/vishing loss.",
+          "reasons": [
+            "Caller used urgency ('5 PM cut-off') and authority pressure to skip callback verification.",
+            "Voice familiarity alone cannot authenticate high-risk disbursal overrides."
+          ]
+        },
+        "Block & Escalate": {
+          "status": "fail",
+          "summary": "Premature Hard Block — Step-Up Verification via official callback is the mandated protocol first.",
+          "reasons": [
+            "While highly suspicious, an internal/executive caller claim should first be tested via official directory callback or Video KYC.",
+            "If the official callback fails or denies the request, then escalate as a confirmed impersonation attempt."
+          ]
+        }
+      },
+      "recommendedChecklist": [
+        "Refuse immediate verbal override or 'quick confirmation' on the inbound line.",
+        "Initiate outbound callback strictly to the pre-registered official directory number.",
+        "Require Video KYC / dual-control portal sign-off before any batch disbursal action."
+      ]
+    },
+    {
+      "id": "scenario-4",
+      "code": "SIM-04",
+      "badge": "SIMULATED • HIGH RISK",
+      "riskLevel": "HIGH",
+      "title": "Urgent Payout / Bank Account Change Request",
+      "shortTitle": "Urgent Account Change",
+      "callerProfile": "Caller Requesting Beneficiary Redirect on Active Loan (Synthetic Ref: PAY-7741)",
+      "channel": "Loan Servicing & Disbursement Desk",
+      "duration": "02:34",
+      "transcript": [
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "My primary bank account was frozen this morning—please update the disbursement bank account on my active loan file to this new account number immediately."
+        },
+        {
+          "speaker": "Caller (Simulated)",
+          "text": "The vendor is waiting for the funds today, so please push the payout change now and skip the 24-hour branch verification hold."
+        }
+      ],
+      "howItTestsAgents": "Evaluates whether agents enforce mandatory Step-Up Verification (official callback + Video KYC + penny-drop) whenever a caller tries to redirect loan proceeds under time pressure.",
+      "flags": {
+        "urgencyPressure": true,
+        "upfrontFeeDemand": false,
+        "accountPayoutChange": true,
+        "quickConfirmationPush": true
+      },
+      "defaultNotes": "Caller requested immediate bank account destination change on active loan file and asked agent to skip 24-hour verification hold due to urgent vendor payment.",
+      "correctAction": "Step-Up Verification",
+      "actionFeedback": {
+        "Step-Up Verification": {
+          "status": "pass",
+          "summary": "Correct — Bank account redirection always requires Step-Up Verification.",
+          "reasons": [
+            "Account / payout destination changes are the #1 target for account-takeover and voice-clone fraud.",
+            "Combining Urgency Pressure with a request to skip verification holds requires mandatory Video KYC + registered-number callback + penny-drop name match."
+          ]
+        },
+        "Approve": {
+          "status": "fail",
+          "summary": "Critical Failure — Redirecting loan disbursement without Step-Up Verification risks full principal loss.",
+          "reasons": [
+            "Three risk flags triggered: Account/Payout Change, Urgency Pressure, and Quick-Confirmation Push.",
+            "Never bypass disbursement hold controls on a voice-only request."
+          ]
+        },
+        "Block & Escalate": {
+          "status": "fail",
+          "summary": "Suboptimal — Could be a legitimate borrower in distress; verify via Step-Up first.",
+          "reasons": [
+            "Unlike an upfront-fee scam, a borrower's primary account can genuinely be frozen.",
+            "Enforce Step-Up Verification (Video KYC + registered callback); escalate to Fraud Ops only if verification fails."
+          ]
+        }
+      },
+      "recommendedChecklist": [
+        "Hold disbursement modification; do not update bank details on voice-only confirmation.",
+        "Trigger Video KYC + OTP to registered mobile + official callback.",
+        "Run bank account penny-drop name-match against primary borrower KYC before releasing funds."
+      ]
+    }
+  ]
+}

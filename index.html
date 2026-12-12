@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neural Defend — Coercion &amp; Confirmation-Trap Call Guard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Compliance & Simulation Banner -->
+    <div class="top-notice" role="region" aria-label="Simulation Notice">
+      <span class="notice-pill">SIMULATED &amp; ILLUSTRATIVE BUYER MODEL</span>
+      <span>Built for Small Finance Banks &amp; Consumer Lending / Loan Verification Calls — Zero real customer PII, zero real phone numbers, zero cloned voices.</span>
+    </div>
+
+    <!-- Header & Public Proof Benchmarks -->
+    <header class="hero-header">
+      <div class="hero-top">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">ND</div>
+          <div>
+            <p class="eyebrow">Round 2 MVP • Small Finance Banks &amp; Consumer Lending</p>
+            <h1>Neural Defend — Coercion &amp; Confirmation-Trap Call Guard</h1>
+            <p class="subtitle">
+              Buyer ROI modeling, agent anti-coercion training, and a live mid-call verification signal inside your lending desk—powered by deterministic policy guardrails.
+            </p>
+          </div>
+        </div>
+        <div class="header-badges">
+          <span class="status-chip status-live"><span class="pulse-dot" aria-hidden="true"></span>LIVE SIGNAL GUARD ACTIVE</span>
+          <span class="status-chip">100% Client-Side</span>
+          <span class="status-chip">Deterministic Policy Engine</span>
+        </div>
+      </div>
+
+      <!-- Prominent Public Proof & Benchmark Strip -->
+      <section class="benchmark-strip" aria-label="Public Benchmarks and Industry Proof">
+        <div class="benchmark-card benchmark-primary">
+          <div class="benchmark-label">Podonos Independent Benchmark</div>
+          <div class="benchmark-value">Ranked #1 of 28 Systems • 99.93%</div>
+          <div class="benchmark-detail">on audio deepfake detection accuracy</div>
+        </div>
+        <div class="benchmark-card">
+          <div class="benchmark-label">Pindrop 2025 Voice Intelligence &amp; Security Report</div>
+          <div class="benchmark-metrics">
+            <div class="pindrop-stat">
+              <strong>1,300%</strong>
+              <span>rise in deepfake fraud attempts in 2024</span>
+            </div>
+            <div class="pindrop-stat">
+              <strong>46 sec</strong>
+              <span>fraud attempt frequency in a US contact centre</span>
+            </div>
+            <div class="pindrop-stat">
+              <strong>149%–475%</strong>
+              <span>growth in synthetic voice attacks in banking &amp; insurance</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <!-- Clear "How It Works (3-Step Flow)" Explainer -->
+    <section class="how-it-works" aria-label="How It Works">
+      <div class="section-head">
+        <div>
+          <h2>How It Works (3-Step Flow)</h2>
+          <p class="section-sub">From call context &amp; detection proof to INR buyer ROI and enforced agent action.</p>
+        </div>
+        <details class="logic-details">
+          <summary>How the Risk Score Is Calculated (Deterministic Logic)</summary>
+          <div class="logic-body">
+            <p>No black-box ML runs in this browser MVP. Every score (0–100) is computed transparently by adding explicit flag weights and keyword cue matches:</p>
+            <ul>
+              <li><strong>Active Risk Flags (max 80 pts):</strong> Upfront Fee Demand (+35), Account / Payout Change (+25), Unverified Quick-Confirmation Push (+20), Urgency Pressure (+15) — capped at 80 pts from flags.</li>
+              <li><strong>Transcript / Call Note Keyword Cues (max 25 pts):</strong> Deterministic phrase matching for fee traps (<code>processing fee</code>, <code>insurance fee</code>, <code>UPI</code>), urgency (<code>15 minutes</code>, <code>expires today</code>, <code>immediately</code>), payout redirection (<code>account change</code>, <code>frozen</code>, <code>skip hold</code>), and confirmation traps (<code>quick confirmation</code>, <code>skip callback</code>, <code>override</code>).</li>
+              <li><strong>Thresholds:</strong> <code>0–29</code> = <strong>LOW RISK</strong> (Approve) | <code>30–59</code> = <strong>SUSPICIOUS</strong> (Step-Up Verification) | <code>60–100</code> = <strong>HIGH CLONE / SCAM RISK</strong> (Step-Up Verification or Block &amp; Escalate when upfront fee trap is present).</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-num">Step 1</div>
+          <h3>Signal &amp; Context Capture</h3>
+          <p>
+            Captures call/scenario inputs (urgency, upfront fee request, account/payout change, unverified &ldquo;quick confirmation&rdquo; push, or custom call notes) alongside Neural Defend&rsquo;s detection proof (Podonos #1 of 28 at 99.93%).
+          </p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">Step 2</div>
+          <h3>Deterministic Risk &amp; Coercion Scoring</h3>
+          <p>
+            Evaluates active risk flags and high-pressure keyword cues to compute a transparent <strong>0–100 Risk Score</strong>, status (<code>LOW RISK</code>, <code>SUSPICIOUS</code>, <code>HIGH CLONE / SCAM RISK</code>), and exact triggered reasons.
+          </p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">Step 3</div>
+          <h3>Buyer ROI &amp; Agent Action Enforcement</h3>
+          <p>
+            Translates exposure into INR numbers (<strong>&#8377;</strong>) for the buyer (Head of Fraud Risk / CISO) and enforces an explicit next action (<strong>Approve</strong>, <strong>Step-Up Verification</strong> via official callback/Video KYC, or <strong>Block &amp; Escalate</strong>) logged in a session audit trail.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Main Tabbed Workspace -->
+    <main class="workspace">
+      <nav class="tab-bar" role="tablist" aria-label="Neural Defend MVP Views">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-calculator" id="btn-tab-calculator" data-tab="tab-calculator">
+          <span class="tab-tag">Tab 1</span>
+          Buyer Loss Calculator (ROI &amp; Exposure)
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-simulator" id="btn-tab-simulator" data-tab="tab-simulator">
+          <span class="tab-tag">Tab 2</span>
+          Fake-Call Simulator (Agent Drill)
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-console" id="btn-tab-console" data-tab="tab-console">
+          <span class="tab-tag">Tab 3</span>
+          Live Signal Inside System (Console &amp; Log)
+        </button>
+      </nav>
+
+      <!-- TAB 1: BUYER LOSS CALCULATOR -->
+      <section id="tab-calculator" class="tab-panel active" role="tabpanel" aria-labelledby="btn-tab-calculator">
+        <div class="panel-header">
+          <div>
+            <span class="sim-badge">ILLUSTRATIVE BUYER MODEL</span>
+            <h2>Buyer Loss Calculator — ROI &amp; Exposure</h2>
+            <p>Illustrative Buyer Model — Adjust inputs to match your bank&rsquo;s call &amp; incident volume.</p>
+          </div>
+          <button type="button" class="btn btn-secondary" id="reset-calc-btn">Reset Defaults</button>
+        </div>
+
+        <div class="calc-layout">
+          <!-- Controls -->
+          <div class="card calc-controls">
+            <h3>Assumptions &amp; Volume Inputs</h3>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="input-calls">Monthly Verification / Lending Calls</label>
+                <input type="number" id="num-calls" min="1" max="100000" step="1" value="5000" aria-label="Monthly Verification Calls number" />
+              </div>
+              <input type="range" id="input-calls" min="1" max="100000" step="1" value="5000" />
+              <div class="range-hints"><span>1</span><span>50,000</span><span>1,00,000</span></div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="input-rate">Estimated High-Risk / Scam Attempt Rate (%)</label>
+                <input type="number" id="num-rate" min="0.01" max="2.0" step="0.01" value="0.15" aria-label="Attempt Rate percentage" />
+              </div>
+              <input type="range" id="input-rate" min="0.01" max="2.0" step="0.01" value="0.15" />
+              <div class="range-hints"><span>0.01%</span><span>1.00%</span><span>2.00%</span></div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="input-loss">Average Direct Transfer / Loan Fraud Loss Y (&#8377;)</label>
+                <input type="number" id="num-loss" min="5000" max="1000000" step="1000" value="50000" aria-label="Average Direct Fraud Loss in INR" />
+              </div>
+              <input type="range" id="input-loss" min="5000" max="1000000" step="1000" value="50000" />
+              <div class="range-hints"><span>&#8377;5,000</span><span>&#8377;5,00,000</span><span>&#8377;10,00,000</span></div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="input-cost">Investigation &amp; Chargeback Cost per Incident Z (&#8377;)</label>
+                <input type="number" id="num-cost" min="3000" max="200000" step="500" value="10000" aria-label="Investigation Cost per Incident in INR" />
+              </div>
+              <input type="range" id="input-cost" min="3000" max="200000" step="500" value="10000" />
+              <div class="range-hints"><span>&#8377;3,000</span><span>&#8377;1,00,000</span><span>&#8377;2,00,000</span></div>
+              <div class="combined-impact-note">
+                Combined Per-Incident Impact (Y + Z): <strong id="combined-impact-val">&#8377;60,000</strong>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="input-prevented">Estimated Prevented Incidents % (Conservative Cap: 70%)</label>
+                <input type="number" id="num-prevented" min="10" max="70" step="1" value="70" aria-label="Prevented Incidents percentage" />
+              </div>
+              <input type="range" id="input-prevented" min="10" max="70" step="1" value="70" />
+              <div class="range-hints"><span>10%</span><span>40%</span><span>70% (Cap)</span></div>
+              <div class="combined-impact-note">
+                Fraud guardrails reduce—never 100% eliminate—incidents and require callback/policy checks.
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="input-guardrail-cost">Illustrative Monthly Guardrail / Verification Cost (&#8377;)</label>
+                <input type="number" id="num-guardrail-cost" min="0" max="200000" step="1000" value="15000" aria-label="Illustrative Monthly Guardrail Cost in INR" />
+              </div>
+              <input type="range" id="input-guardrail-cost" min="0" max="200000" step="1000" value="15000" />
+              <div class="range-hints"><span>&#8377;0</span><span>&#8377;1,00,000</span><span>&#8377;2,00,000</span></div>
+            </div>
+          </div>
+
+          <!-- Outputs -->
+          <div class="calc-outputs">
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <div class="kpi-label">Monthly At-Risk Call Incidents</div>
+                <div class="kpi-value" id="kpi-incidents">7.5</div>
+                <div class="kpi-sub">High-risk social engineering / clone attempts</div>
+              </div>
+              <div class="kpi-card kpi-warn">
+                <div class="kpi-label">Monthly Unprotected Financial Exposure</div>
+                <div class="kpi-value" id="kpi-exposure">&#8377;4,50,000</div>
+                <div class="kpi-sub">Without Step-Up &amp; Coercion Guard</div>
+              </div>
+              <div class="kpi-card kpi-good">
+                <div class="kpi-label">Gross Estimated Loss Prevented</div>
+                <div class="kpi-value" id="kpi-prevented">&#8377;3,15,000</div>
+                <div class="kpi-sub">Net Monthly Benefit: <strong id="kpi-net-monthly">&#8377;3,00,000</strong></div>
+              </div>
+              <div class="kpi-card kpi-highlight">
+                <div class="kpi-label">Net Annualized Benefit Estimate</div>
+                <div class="kpi-value" id="kpi-annual">&#8377;36,00,000</div>
+                <div class="kpi-sub">12-month net benefit after guardrail cost (Illustrative)</div>
+              </div>
+            </div>
+
+            <div class="card breakdown-card">
+              <h3>Exposure &amp; Protection Breakdown (Illustrative Model)</h3>
+              <p class="muted" style="margin: 0 0 10px; font-size: 0.8rem;">
+                Official Neural Defend pricing is custom/scoped by deployment &amp; volume (not publicly listed); this calculator is an illustrative buyer planning model.
+              </p>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Metric</th>
+                      <th>Formula / Basis</th>
+                      <th class="text-right">Monthly</th>
+                      <th class="text-right">Annualized (12x)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="calc-breakdown-body">
+                    <!-- Populated by app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: FAKE-CALL SIMULATOR -->
+      <section id="tab-simulator" class="tab-panel" role="tabpanel" aria-labelledby="btn-tab-simulator" hidden>
+        <div class="panel-header">
+          <div>
+            <span class="sim-badge">SIMULATED TRAINING DRILL</span>
+            <h2>Fake-Call Simulator — Agent Training Drill</h2>
+            <p>Train loan verification &amp; servicing agents to recognize coercion traps, advance-fee scams, and synthetic &ldquo;quick confirmation&rdquo; audio pushes.</p>
+          </div>
+          <div class="score-pill" aria-live="polite">
+            <span>Training Score:</span>
+            <strong id="training-score">0 / 0</strong>
+          </div>
+        </div>
+
+        <div class="scenario-selector" id="sim-scenario-list" role="group" aria-label="Select Simulated Scenario">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="sim-workspace">
+          <div class="card sim-brief">
+            <div class="sim-meta-row">
+              <span class="sim-code" id="sim-code">SIM-01</span>
+              <span class="sim-risk-tag" id="sim-risk-tag">SIMULATED</span>
+            </div>
+            <h3 id="sim-title">Loading scenario...</h3>
+            <div class="meta-grid">
+              <div><span class="meta-label">Caller Profile:</span> <span id="sim-caller"></span></div>
+              <div><span class="meta-label">Channel:</span> <span id="sim-channel"></span></div>
+              <div><span class="meta-label">Simulated Duration:</span> <span id="sim-duration"></span></div>
+            </div>
+
+            <div class="waveform-panel" id="sim-waveform-panel" data-risk="low">
+              <div class="waveform-header">
+                <div class="waveform-title-group">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span class="waveform-label">Simulated Voice-Signal Waveform</span>
+                  <span class="waveform-state" id="sim-wave-status">LOW RISK PROFILE</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-xs wave-toggle-btn" id="sim-wave-toggle" aria-pressed="true">
+                  Pause Simulated Call Pulse
+                </button>
+              </div>
+              <div class="waveform-bars is-playing" id="sim-waveform" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="transcript-box">
+              <h4>Simulated Call Transcript Excerpt</h4>
+              <div id="sim-transcript" class="transcript-lines"></div>
+            </div>
+
+            <div class="tests-agents-box">
+              <h4>How This Scenario Tests Agents</h4>
+              <p id="sim-tests-agents"></p>
+            </div>
+          </div>
+
+          <div class="card sim-decision">
+            <h3>Choose Required Agent Action</h3>
+            <p class="decision-hint">Select the policy-compliant action for this simulated call:</p>
+
+            <div class="action-buttons" id="sim-action-buttons">
+              <button type="button" class="action-btn action-approve" data-action="Approve">
+                <strong>Approve</strong>
+                <span>Proceed with standard servicing</span>
+              </button>
+              <button type="button" class="action-btn action-stepup" data-action="Step-Up Verification">
+                <strong>Step-Up Verification (Callback / Video KYC)</strong>
+                <span>Hold action &amp; verify out-of-band</span>
+              </button>
+              <button type="button" class="action-btn action-block" data-action="Block & Escalate">
+                <strong>Block &amp; Escalate</strong>
+                <span>Terminate &amp; route to Fraud Ops</span>
+              </button>
+            </div>
+
+            <div id="sim-feedback" class="feedback-box" hidden aria-live="polite">
+              <div class="feedback-header">
+                <span id="sim-feedback-badge" class="feedback-badge"></span>
+                <strong id="sim-feedback-summary"></strong>
+              </div>
+              <ul id="sim-feedback-reasons" class="feedback-list"></ul>
+              <div class="checklist-mini">
+                <h4>Required Protocol Checklist</h4>
+                <ul id="sim-feedback-checklist"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: LIVE SIGNAL INSIDE THEIR SYSTEM -->
+      <section id="tab-console" class="tab-panel" role="tabpanel" aria-labelledby="btn-tab-console" hidden>
+        <div class="panel-header">
+          <div>
+            <span class="sim-badge">SIMULATED AGENT CONSOLE</span>
+            <h2>Demo of the Signal Inside Their System</h2>
+            <p>Simulated lending agent workspace: load a preset case or enter custom call notes, toggle risk flags, run the deterministic check, and log the enforced decision.</p>
+          </div>
+        </div>
+
+        <div class="console-grid">
+          <!-- Left: Input & Flags -->
+          <div class="card console-input-card">
+            <div class="preset-row">
+              <label for="console-preset-select">Load Preset Case (from <code>scenarios.json</code>):</label>
+              <div class="preset-controls">
+                <select id="console-preset-select">
+                  <option value="">-- Custom / Manual Entry --</option>
+                </select>
+                <button type="button" class="btn btn-secondary btn-sm" id="load-preset-btn">Load Case</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="console-notes">Live Call Notes / Transcript Snippet (Simulated)</label>
+              <textarea id="console-notes" rows="4" placeholder="Type or paste simulated call notes (e.g., 'Caller demanding urgent ₹9,500 processing fee via UPI within 15 minutes and asking to skip callback...')"></textarea>
+            </div>
+
+            <div class="flags-section">
+              <h4>Active Risk Flags</h4>
+              <div class="flags-grid">
+                <label class="flag-toggle">
+                  <input type="checkbox" id="flag-urgency" />
+                  <span>
+                    <strong>Urgency Pressure</strong>
+                    <small>Artificial deadline / immediate release demand</small>
+                  </span>
+                </label>
+                <label class="flag-toggle">
+                  <input type="checkbox" id="flag-fee" />
+                  <span>
+                    <strong>Upfront Fee Demand</strong>
+                    <small>Processing / insurance fee before disbursal</small>
+                  </span>
+                </label>
+                <label class="flag-toggle">
+                  <input type="checkbox" id="flag-account" />
+                  <span>
+                    <strong>Account / Payout Change</strong>
+                    <small>Redirecting loan disbursement bank details</small>
+                  </span>
+                </label>
+                <label class="flag-toggle">
+                  <input type="checkbox" id="flag-quick" />
+                  <span>
+                    <strong>Unverified Quick-Confirmation Push</strong>
+                    <small>Skipping callback, Video KYC, or hold rules</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="console-run-row">
+              <button type="button" class="btn btn-primary" id="run-signal-btn">Run Live Signal Check</button>
+              <span class="proof-mini">Backed by Podonos #1 (99.93%) &amp; Deterministic Guardrails</span>
+            </div>
+          </div>
+
+          <!-- Right: Live Alert Banner & Checklist -->
+          <div class="card console-output-card">
+            <h3>Mid-Call Signal &amp; Enforcement Output</h3>
+
+            <div id="signal-banner" class="signal-banner banner-neutral" aria-live="polite">
+              <div class="signal-score-box">
+                <svg class="risk-gauge-svg" viewBox="0 0 88 88" aria-hidden="true">
+                  <circle class="gauge-track" cx="44" cy="44" r="36" />
+                  <circle class="gauge-arc" id="signal-gauge-arc" cx="44" cy="44" r="36" stroke-dasharray="226.195" stroke-dashoffset="226.195" />
+                </svg>
+                <div class="gauge-center">
+                  <span class="signal-score-label">RISK</span>
+                  <strong id="signal-score-num">--</strong>
+                  <span class="signal-score-max">/ 100</span>
+                </div>
+              </div>
+              <div class="signal-details">
+                <div class="signal-status-row">
+                  <span id="signal-status-badge" class="status-pill-lg">AWAITING CHECK</span>
+                  <span id="signal-recommended-action" class="recommended-action">Run a check to see required action</span>
+                </div>
+                <p id="signal-summary-text">Select a preset scenario or toggle risk flags, then click <strong>Run Live Signal Check</strong>.</p>
+              </div>
+            </div>
+
+            <div class="waveform-panel" id="console-waveform-panel" data-risk="low">
+              <div class="waveform-header">
+                <div class="waveform-title-group">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span class="waveform-label">Live Voice-Signal Waveform</span>
+                  <span class="waveform-state" id="console-wave-status">STANDBY • LOW</span>
+                </div>
+                <button type="button" class="btn btn-secondary btn-xs wave-toggle-btn" id="console-wave-toggle" aria-pressed="true">
+                  Pause Simulated Call Pulse
+                </button>
+              </div>
+              <div class="waveform-bars is-playing" id="console-waveform" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+
+            <div class="signal-breakdown-cols">
+              <div>
+                <h4>Triggered Flags &amp; Keyword Cues</h4>
+                <ul id="signal-triggers-list" class="clean-list">
+                  <li class="muted">No signal check executed yet.</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Required Step-Up Verification Checklist</h4>
+                <ul id="signal-checklist" class="clean-list">
+                  <li class="muted">Checklist appears after signal check.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Session Verification Audit Log -->
+        <div class="card audit-log-card">
+          <div class="audit-header">
+            <div>
+              <h3>Session Verification Audit Log</h3>
+              <p>Every live signal check is recorded locally in this session for compliance &amp; CISO auditability.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="clear-log-btn">Clear Log</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Case / Source</th>
+                  <th>Risk Score</th>
+                  <th>Status</th>
+                  <th>Enforced Action</th>
+                  <th>Triggered Cues</th>
+                </tr>
+              </thead>
+              <tbody id="audit-log-body">
+                <tr class="empty-row">
+                  <td colspan="6">No checks logged yet in this session. Click &ldquo;Run Live Signal Check&rdquo; above.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>
+        <strong>Neural Defend — Coercion &amp; Confirmation-Trap Call Guard</strong> • Round 2 Buildathon MVP •
+        All scenarios, transcripts, and ROI figures are <strong>SIMULATED / ILLUSTRATIVE</strong>.
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
